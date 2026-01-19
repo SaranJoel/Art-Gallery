@@ -264,12 +264,6 @@ npm install
 
 ---
 
-## 📄 License
-
-This project is private and intended for educational purposes.
-
----
-
 ## 👤 Author
 
-Built with ❤️ using React and Vite.
+Built using React and Vite BY SaranJoel.
